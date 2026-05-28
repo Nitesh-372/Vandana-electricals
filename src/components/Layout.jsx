@@ -219,7 +219,7 @@ function Footer({ navigate }) {
         <div className="footer-col">
           <h4>Contact</h4>
           <ul>
-            <li>Shop No.2214/13,chah Indara , Bhagirath Palace</li>
+            <li>Shop No.2114/13,chah Indara , Bhagirath Palace</li>
             <li>Chandni Chowk, Delhi - 110006</li>
             <li><a href="tel:+919810862115">+91 98108 62115</a></li>
             <li><a href="mailto:rajeshguptavdn@gmail.com">rajeshguptavdn@gmail.com</a></li>
