@@ -133,7 +133,7 @@ export default function Layout({ activePath, navigate, children }) {
   return (
     <>
       <div className={`loader ${loaded ? 'done' : ''}`} id="loader" aria-hidden="true">
-        <div className="loader-logo"><img src="/images/converted.svg" alt="" /></div>
+        <div className="loader-logo"><img src="/images/favicon.svg" alt="" /></div>
         <div className="loader-bar"><div className="loader-fill" style={{ width: loaderFilled ? '100%' : '0%' }} /></div>
       </div>
       <div className="cursor" ref={cursorRef} />
@@ -144,7 +144,7 @@ export default function Layout({ activePath, navigate, children }) {
 
       <nav className={scrolled ? 'scrolled' : ''}>
         <a href="/" className="nav-logo" onClick={go('/')}>
-          <div className="nav-logo-icon"><img src="\images\converted.svg" width="44px" height="34px" alt="" /></div>
+          <div className="nav-logo-icon"><img src="\images\favicon.svg" width="44px" height="34px" alt="" /></div>
           <div className="nav-logo-text">
             <div className="brand">VANDANA ELECTRICALS</div>
             <div className="tagline">Since 1994 · Bhagirath Palace, Delhi</div>
@@ -202,7 +202,7 @@ function Footer({ navigate }) {
       <div className="footer-grid">
         <div className="footer-brand">
           <a href="/" className="nav-logo" onClick={go('/')}>
-            <div className="nav-logo-icon"><img src="\images\converted.svg" height="34px" width="44px" alt="" /></div>
+            <div className="nav-logo-icon"><img src="\images\favicon.svg" height="34px" width="44px" alt="" /></div>
             <div className="nav-logo-text">
               <div className="brand">VANDANA ELECTRICALS</div>
               <div className="tagline">Since 1994 · Delhi</div>
